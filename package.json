@@ -1,0 +1,26 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "env-cmd -f .env.development nodemon index.js",
+  "build": "env-cmd -f .env.production node index.js",
+  "deploy": "env-cmd -f .env.domain node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Artsmon25/L8_NodeBase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Artsmon25/L8_NodeBase/issues"
+  },
+  "homepage": "https://github.com/Artsmon25/L8_NodeBase#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
